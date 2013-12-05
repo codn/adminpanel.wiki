@@ -1,4 +1,4 @@
-To cut the procuts images to your own sizes simply add a ProductUploader extending the default Adminpanel::ImageUploader and add your own versions of the image!
+To add your own versions of the product images simply add a ProductUploader extending the default Adminpanel::ImageUploader and add your own versions of the image!
 
     class ProductUploader < Adminpanel::ImageUploader
         version :owl do 

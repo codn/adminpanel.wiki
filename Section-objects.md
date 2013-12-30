@@ -3,3 +3,4 @@ To create a section via the seeds, the section has the parameters:
 * `:has_description => #boolean` true will show the WYSIWYG editor
 * `:key => "key"` #name to query the database Section.find_by_key("key")
 * `:has_image => #boolean` true will let you upload images on this
+* `:page => "index"` #this is the page that this section will belong to, to group them in the panel.

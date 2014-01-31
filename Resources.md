@@ -26,8 +26,9 @@ end
 
 You have to create the controller for this model too sadly, Here's a working example that'll give you the REST actions, the controller for your resources live in `app/controllers/adminpanel/$resource$sController`, the controller for the example is:
 ```
-class ApplicationController < ActionController::Base
-  protect_from_forgery
+module Adminpanel
+	class BooksController < Adminpanel::ApplicationController
+	end
 end
 ```
 It inherit from [inherited_resources](https://github.com/josevalim/inherited_resources).

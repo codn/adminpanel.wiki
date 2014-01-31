@@ -1,15 +1,15 @@
 The form currently supports the following types only, pull requests are accepted:
 
-`:type => "text_field"`
-`:type => "adminpanel_file_field"`
-`:type => "wysiwyg_field"`
-`:type => "radio_button_group"`
-`:type => "check_box"`
-`:type => "select"`
-`:type => "number_field"`
-`:type => "password_field"`
-`:type => "text_area"`
-`:type => "submit"`
-`:type => "date_picker"`
-`:type => "prepend_field"`
-`:type => "append_field"`
+* `:type => "text_field"`
+* `:type => "adminpanel_file_field"`
+* `:type => "wysiwyg_field"`
+* `:type => "radio_button_group"`
+* `:type => "check_box"`
+* `:type => "select"`
+* `:type => "number_field"`
+* `:type => "password_field"`
+* `:type => "text_area"`
+* `:type => "submit"`
+* `:type => "date_picker"`
+* `:type => "prepend_field"`
+* `:type => "append_field"`

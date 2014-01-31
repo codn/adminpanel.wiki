@@ -24,7 +24,15 @@ module Adminpanel
 end
 ```
 
-You have to overwrite the static methods of `self.form_attributes`, that method should return a hash in the form of:
+You have to create the controller for this model too sadly, Here's a working example that'll give you the REST actions, the controller for your resources live in `app/controllers/adminpanel/$resource$sController`, the controller for the example is:
+```
+class ApplicationController < ActionController::Base
+  protect_from_forgery
+end
+```
+It inherit from [inherited_resources](https://github.com/josevalim/inherited_resources).
+
+To make a resource work, you just need to overwrite the static methods of `self.form_attributes`, this method should return a hash in the form of:
 ```
 {
     :model_fieldname_in_db => {:type => "form_type", :name => "Name to be displayed in the form"},

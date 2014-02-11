@@ -13,4 +13,5 @@ of course, you can choose what parameters to send. The list of supported paramet
     field:datepicker
     
 ```
-This will make the migration, create the necessary files with the necessary information, after this you should migrate the database, and then you'd be able to acces "/adminpanel/guitars" and start creating objects
+
+where `field` is the name of the field that you want in the database. This will make the migration, create the necessary files with the necessary information, after this you should migrate the database, and then you'd be able to acces "/adminpanel/guitars" and start creating objects

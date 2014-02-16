@@ -16,4 +16,5 @@ Also supports `belongs_to` asocciation as a value and `images` if you want a mod
     category:belongs_to #category is the name of the model, should be the name of your model.
     field:images #this will also generate the relationship needed
 ```
-`field` is the name of the field that you want in the database. This will make the migration, create the necessary files with the necessary information, after this you should migrate the database, and then you'd be able to acces "/adminpanel/guitars" and start creating objects
+Note that the belongs_to also needs that the model that belongs to (in this case category) have the field "name" in the database.
+`field` is the name of the field that you want in the database. This will make the migration, create the necessary files with the necessary information, after this you should migrate the database, and then you'd be able to acces "/adminpanel/yourmodel" and start creating objects

@@ -21,6 +21,8 @@ module Adminpanel
     end
 end
 ```
+If you want an attribute that isn't going to be showable in the views like a password you can add `"show" => "false" in the attribute properties
+
 
 You have to create the controller for this model too sadly, Here's a working example that'll give you the REST actions, the controller for your resources live in `app/controllers/adminpanel/$resource$sController`, the controller for the example is:
 ```

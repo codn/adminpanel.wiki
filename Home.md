@@ -6,4 +6,4 @@ After using the [initialize generator](https://github.com/joseramonc/adminpanel/
 
 To read how your resource should be created check [resource wiki](https://github.com/joseramonc/adminpanel/wiki/Resources)
 
-You can also seed your adminpanel database with help of the [adminpnael:populate[field:type] rake task](https://github.com/joseramonc/adminpanel/wiki/adminpanel)
+You can also seed your adminpanel database with help of the [adminpnael:populate[field:type] rake task](https://github.com/joseramonc/adminpanel/wiki/adminpanel:populate-Rake-task)

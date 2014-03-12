@@ -10,7 +10,9 @@ supportes parameters for `type` are
 
 `description` or `lorem` value will be a lorem ipsum between 60 and 80 words
 
-`number` value will be a number between 1 and 500
+`lorem_name` or `sentence` value will be a lorem ipsum [1..4] words
+
+`number` value will be a number between 1 and 5000
 
 `id` will serach for a random `Adminpanel::Field` and assign model.field_id to it
 

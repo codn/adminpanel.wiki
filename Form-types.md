@@ -14,3 +14,4 @@ The form currently supports the following types only, pull requests are accepted
 * `"type" => "prepend_field"`
 * `"type" => "append_field"`
 * `"type" => "belongs_to", "model" => "Adminpanel::Category" #model is also required for type belongs_to`
+* `"type" => "has_many", "model" => "Adminpanel::Category", "name" => "category_ids" #model is also required in has many`

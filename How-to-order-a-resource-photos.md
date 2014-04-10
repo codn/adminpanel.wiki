@@ -1,4 +1,6 @@
-When inside your model, you have a gallery and need to order it define the method:
+We'll take `Adminpanel::Post` as an example for this.
+
+When you need to have the photos of the model with a gallery ordered you need to define the method in `post.rb`:
 
     def self.act_as_a_gallery?
       'postfiles' #this is your 'mount_images :postfiles' model
@@ -10,4 +12,4 @@ In `postfile.rb` define
       'post_id' #this is the parent model reference
     end
 
-Add `act_as_a_gallery` and a database field named `position`. And you are ready to go!
+Add `act_as_a_gallery` to `postfile.rb` and a `integer` database field named `position`. And you are ready to go!

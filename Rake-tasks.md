@@ -4,7 +4,7 @@ The available rake tasks are
 
 * `adminpanel:populate` [populate wiki](https://github.com/joseramonc/adminpanel/wiki/Rake-task-adminpanel:populate)
 
-* `adminpanel:section` [section wiki](https://github.com/joseramonc/adminpanel/wiki/Section-task)
+* `adminpanel:section` [section wiki](https://github.com/joseramonc/adminpanel/wiki/Rake-task-adminpanel:section)
 
 * `adminpnael:dump_sections` Creates/overwrite `db/seeds.rb` with your sections
 

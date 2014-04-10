@@ -9,9 +9,9 @@ The type in the values is the input that it's going to be generated.
 * `"type" => "password_field"`
 * `"type" => "text_area"`
 * `"type" => "date_picker"`
-* `"type" => "prepend_field"` #not yet implemented
-* `"type" => "append_field"` #not yet implemented
 * `"type" => "belongs_to", "model" => "Adminpanel::Category" #model is also required for type belongs_to`
 * `"type" => "has_many", "model" => "Adminpanel::Category" #model is also required in has many`
 
-If you want an attribute that isn't going to be showable in the views like a password you can add `"show" => "false" in the attribute properties
+Some special attributes can be passed in the properties
+*  `'show' => 'false'` If you want an attribute that isn't going to be displayed in index and show.
+*  `'remote_resource' => false` This resource isn't going to be created, valid when type is `has_many` and `belongs_to`

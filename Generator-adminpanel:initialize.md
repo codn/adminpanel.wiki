@@ -4,4 +4,4 @@ To create the default tables that adminpanel is going to use make sure to run th
 
 this create the migration for the default tables that adminpanel uses and other files that are defaults too. for help and options on this command run:
 
-`rails generate adminpanel:intialize`
+`rails generate adminpanel:intialize --help`

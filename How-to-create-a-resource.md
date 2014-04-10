@@ -29,4 +29,4 @@ def self.form_attributes
 end
 ```
 and overwrite `self.display_name` too, this should return a string with the name of the model that's going to be displayed
-to get more help with types and extra values for `self.form_attributes` read the [form_attributes wiki](https://github.com/joseramonc/adminpanel/wiki/Form-types), `'type'` is a mandatory attributes, the rest attributes are set into the input generated.
+to get more help with types and extra values for `self.form_attributes` read the [form_attributes wiki](https://github.com/joseramonc/adminpanel/wiki/Description-self.form_attributes), `'type'` is a mandatory attributes, the rest attributes are set into the input generated.

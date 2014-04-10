@@ -13,12 +13,18 @@ You can have an uploader for every model, for example, if your model has_many ph
 
 Then just modify your `PhotoUploader` under app/uploaders/adminpanel/photo_uploader.rb
 
-and in your model that has the photos add `mount_images :photos`, and this in the `form_attributes`
+And in your model that has the photos, add: 
 
+*  `mount_images :photos`
+*   this:
 
      {
           "photos" => {
             "type" => "adminpanel_file_field", 
             "name" => "image"
           }
-        },
+      },
+
+in the `form_attributes`.
+
+*  add `:photos_attributes` in `attr_accesible`

@@ -10,6 +10,4 @@ The available rake tasks are
 
 * `adminpanel:user` creates admin@codn.com user to log in.
 
-* `adminpanel:dump_categories` Creates/overwrite `db/seeds.rb` with your categories
-
 * `adminpanel:dump` This is the recommended behavior when dumping, Creates/overwrite `db/seeds.rb` with your sections and categories.

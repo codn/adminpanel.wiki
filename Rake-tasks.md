@@ -6,7 +6,7 @@ The available rake tasks are
 
 * `adminpanel:section` [section wiki](https://github.com/joseramonc/adminpanel/wiki/Rake-task-adminpanel:section)
 
-* `adminpanel:user` creates admin@codn.com user to log in.
+* `adminpanel:user` creates and displays password for admin@codn.com user to log in.
 
 * `adminpanel:dump` **This is the recommended behavior when dumping**, Creates/overwrite `db/seeds.rb` with your sections and categories.
 

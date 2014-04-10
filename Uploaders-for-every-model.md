@@ -9,7 +9,7 @@ You can have an uploader for every model, for example, if your model has_many ph
        end
      end
 
-NOTE:the uploader field has to be FILE.
+**NOTE:the uploader field has to be `file`**
 
 Then just modify your `PhotoUploader` under app/uploaders/adminpanel/photo_uploader.rb
 

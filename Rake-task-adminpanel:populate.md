@@ -11,4 +11,4 @@ supportes parameters for `type` are
 * `url` generates a random url
 * `id` will serach for a random `Adminpanel::Field` and assign model.field_id to it
 * `email` will generate a valid email (don't match with name)
-* `image` will force the insantiation of the image and will have field dimensions (field should be YxZ where Y and Z are integers ex: 230:450:image) you'll be able to access the image link with `model.images.first.file` **Note that this is not using carrierwave so in production should be slightly different**
+* `image` will force the insantiation of the image but without a file, you'll just have the records in the database.

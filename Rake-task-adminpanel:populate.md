@@ -7,7 +7,7 @@ supportes parameters for `type` are
 * `category` Faker::Commerce.product_name
 * `description` or `lorem` value will be a lorem ipsum between 60 and 80 words
 * `number` value will be a number between 1 and 5000
-* `url` generates a random url
+* `url` Random url
 * `lat` random latitude for google maps
 * `lng` generates a longitude for google maps
 * `lat_mid` random latitude in merida for google maps

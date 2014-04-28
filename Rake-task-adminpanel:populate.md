@@ -2,13 +2,16 @@ You can use `bundle exec rake adminpanel:populate[x, model, field:type field2:ty
 
 supportes parameters for `type` are
 
-* `nothing` value will be Lorem ipsum dolor sit amec
-* `name` value will be a prefix, a name and a last name
-* `category` value will be a category name
+* `nothing` or any of valid option. Ramdom lorem 1..6 words
+* `name` Random name
+* `category` Faker::Commerce.product_name
 * `description` or `lorem` value will be a lorem ipsum between 60 and 80 words
-* `lorem_name` or `sentence` value will be a lorem ipsum [1..4] words
 * `number` value will be a number between 1 and 5000
 * `url` generates a random url
+* `lat` random latitude for google maps
+* `lng` generates a longitude for google maps
+* `lat_mid` random latitude in merida for google maps
+* `lng_mid` generates a longitude in merida for google maps
 * `id` will serach for a random `Adminpanel::Field` and assign model.field_id to it
 * `email` will generate a valid email (don't match with name)
 * `image` will force the insantiation of the image but without a file, you'll just have the records in the database.

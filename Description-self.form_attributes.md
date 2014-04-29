@@ -16,4 +16,4 @@ Some special attributes can be passed in the properties
 *  `'show' => 'false'` If you want an attribute that isn't going to be displayed in index and show.
 *  `'show' => 'index'` If you want an attribute to be displayed in index only.
 *  `'show' => 'show'` If you want an attribute to be displayed in show only.
-*  `'remote_resource' => false` This resource isn't going to be created, valid when type is `has_many` and `belongs_to`
+*  `'remote_resource' => false` This resource isn't going to be created in relations forms, valid when type is `has_many` and `belongs_to`

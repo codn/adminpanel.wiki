@@ -22,4 +22,5 @@ Some special attributes can be passed in the properties
 
 # def self.routes_options
 This method should return a hash with params for the `resources` method in the `routes`, for example
-    `{ only:[:index, :new, :show] } `
+   
+`{ only:[:index, :new, :show] } `

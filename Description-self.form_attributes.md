@@ -17,4 +17,4 @@ Some special attributes can be passed in the properties
 *  `'show' => 'index'` If you want an attribute to be displayed in index only.
 *  `'show' => 'show'` If you want an attribute to be displayed in show only.
 *  `'remote_resource' => false` This resource isn't going to be created in relations forms, valid when type is `has_many` and `belongs_to`
-* `'max-files' => '15'` This is the maximum number of attachments that each model is going to have.
+* `'max-files' => 15` This is the maximum number of attachments that each model is going to have.

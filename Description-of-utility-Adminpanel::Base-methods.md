@@ -1,3 +1,4 @@
+# def self.form_attributes
 The type in the values is the input that it's going to be generated.
 
 * `"type" => "text_field"`
@@ -18,3 +19,7 @@ Some special attributes can be passed in the properties
 *  `'show' => 'show'` If you want an attribute to be displayed in show only.
 *  `'remote_resource' => false` This resource isn't going to be created in relations forms, valid when type is `has_many` and `belongs_to`
 * `'max-files' => 15` This is the maximum number of attachments that each model is going to have.
+
+# def self.routes_options
+This method should return a hash with params for the `resources` method in the `routes`, for example
+    `{ only:[:index, :new, :show] } `

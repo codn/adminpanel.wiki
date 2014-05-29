@@ -1,0 +1,1 @@
+With this, the resource is going to have a facebook button to share the post on facebook

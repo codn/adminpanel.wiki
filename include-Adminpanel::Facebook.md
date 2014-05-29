@@ -1,1 +1,1 @@
-With this, the resource is going to have a facebook button to share the resource on facebook
+With this, the resource is going to have a facebook button to share the resource on facebook, you'll have to set  your `fb_app_id` and `fb_app_secret` in your configuration and have the fb app configured correctly.

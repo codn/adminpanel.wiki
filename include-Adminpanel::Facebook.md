@@ -1,6 +1,6 @@
 With this, the resource is going to have a facebook button to share the resource on facebook, you'll have to set  your `fb_app_id` and `fb_app_secret` in your configuration and have the fb app configured correctly.
 
-You have to whitelist the params `fb_message`, and `fb_page_access_key`
+You have to whitelist the params `fb_message`, and `fb_page_access_key` in your controller
 
 And overwrite instance_method 
 

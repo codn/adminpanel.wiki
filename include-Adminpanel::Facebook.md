@@ -8,4 +8,4 @@ And overwrite instance_method
       Rails.application.routes.url_helpers.nintendo_url(self, host: 'www.rentadoraisla.com')
     end
 
-That method should return the link of public location of that resource.
+That method should return the link that it's going to be shared

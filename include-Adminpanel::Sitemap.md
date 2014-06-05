@@ -1,0 +1,1 @@
+When included, it's going to add callbacks `after_create`, `after_destroy`, and after_update` for the resource, and in the callback is going to ping google, ping and ask about the sitemap. the sitemap should be in `www.host.com/sitemap.xml` (a common implementation can be found here)[https://gist.github.com/joseramonc/685aa22b81ec48235788]

@@ -4,7 +4,7 @@ You have to whitelist the params `fb_message`, and `fb_page_access_key` in your 
 
 And overwrite instance_method 
 
-    def fb_link
+    def share_link
       Rails.application.routes.url_helpers.nintendo_url(self, host: 'www.rentadoraisla.com')
     end
 

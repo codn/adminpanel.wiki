@@ -1,0 +1,1 @@
+When including twitter, similar to facebook, you'll have to set your `twitter_api_key` and `twitter_api_secret` in your adminpanel setup, overwrite instance method `share_link` of the resource and you're ready to go!

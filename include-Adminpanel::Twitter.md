@@ -1,1 +1,9 @@
-When including twitter, similar to facebook, you'll have to set your `twitter_api_key` and `twitter_api_secret` in your adminpanel setup, overwrite instance method `share_link` of the resource and you're ready to go!
+When including twitter, similar to facebook, you'll have to set your `twitter_api_key` and `twitter_api_secret` in your adminpanel setup, whitelist `:twitter_message` in the controller
+
+And overwrite instance_method 
+
+    def share_link
+      Rails.application.routes.url_helpers.nintendo_url(self, host: 'www.rentadoraisla.com')
+    end
+
+Then, you're ready to go!

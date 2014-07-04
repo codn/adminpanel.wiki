@@ -2,7 +2,7 @@
 The type in the values is the input that it's going to be generated.
 
 * `"type" => "text_field"`
-* `"type" => "adminpanel_file_field" #this works with a [gallery](https://github.com/joseramonc/adminpanel/wiki/Uploaders-for-every-model)`
+* `"type" => "adminpanel_file_field" #this works with a '[gallery](https://github.com/joseramonc/adminpanel/wiki/Uploaders-for-every-model)
 * `"type" => "file_field"`
 * `"type" => "wysiwyg_field"`
 * `"type" => "boolean"`

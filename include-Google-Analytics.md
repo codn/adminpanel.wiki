@@ -1,17 +1,9 @@
-To take advantage of the Integration with the Google Analytics Service you should add the analytics script to the public side of your application and then create an intializer called when you setup your authentication with Google
+To take advantage of the Integration with the Google Analytics Service you should add the analytics script to the public side of your application and then create an intializer called when you setup your authentication with Google.
 
-	# The configuration values you can provide are
-
-	Adminpanel.setup do |config|
-		# You get this from the Google Analytics Dashboard, this configuration is required.
-		config.analytics_profile_id = '12341234'
-		# The next configuration is the file used to establish server to server authentication/authorization
-		# you need to download this file from the Google Developers Console
-		# and place it inside your application, this configuration is required.
-		config.analytics_key_filename = '12345ABCDE.p12'
-		# Path to the key file, defaults to config/analytics
-  		config.analytics_key_path = "config/analytics"
-	end
+* `config.analytics_account_email` : Your account email (you can create a new one just for this purpose...)
+* `config.analytics_profile_id` : your account id (same advice)
+* `config.analytics_key_filename` : your certificate file, make sure you don't share this secret file.
+* `config.analytics_key_path` : your directory path for the file, make sure it's a directory (ends with '/'
 
 Currently it only shows the visits from the last week, but more integrations will come.
 

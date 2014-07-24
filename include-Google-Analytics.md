@@ -12,3 +12,4 @@ For more information about using the Google API visit
 * [Google API Ruby Client](https://github.com/google/google-api-ruby-client)
 * [Google OAuth 2.0](https://developers.google.com/accounts/docs/OAuth2)
 * [Google Developers Console](https://cloud.google.com/console)
+* [id](https://developers.google.com/analytics/devguides/config/mgmt/v3/mgmtReference/management/accountSummaries/list)

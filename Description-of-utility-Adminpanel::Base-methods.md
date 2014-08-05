@@ -25,3 +25,17 @@ Some special attributes can be passed in the properties
 This method should return a hash with params for the `resources` method in the `routes`, for example
    
 `{ except:[:destroy, :new], path:'super-resource' } `
+
+# def self.member_routes
+    [{
+      'put' => {
+        'path' => :some_controller_method,
+        'args' => { as: 'super_action', path: 'super-path' }
+      },
+      'post' => {
+        'path' => :other_controller_method,
+        'args' => { as: 'move_to_better' }
+      } 
+    }]
+
+# def self.collection_routes

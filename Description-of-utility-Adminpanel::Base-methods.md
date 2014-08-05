@@ -28,6 +28,7 @@ This method should return a hash with params for the `resources` method in the `
 
 # def self.member_routes
 This methods insert routes inside a member when generating the routes, for restful custom routes.
+
     [{
       'put' => {
         'path' => :some_controller_method,
@@ -40,6 +41,7 @@ This methods insert routes inside a member when generating the routes, for restf
     }]
 
 Adminpanel is going to insert those routes into:
+    
     resources :model do
       member do
         put :some_controller_methods, { as: 'super_action', path: 'super-path' }

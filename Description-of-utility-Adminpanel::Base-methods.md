@@ -27,6 +27,7 @@ This method should return a hash with params for the `resources` method in the `
 `{ except:[:destroy, :new], path:'super-resource' } `
 
 # def self.member_routes
+This methods insert routes inside a member when generating the routes, for restful custom routes.
     [{
       'put' => {
         'path' => :some_controller_method,
@@ -34,8 +35,17 @@ This method should return a hash with params for the `resources` method in the `
       },
       'post' => {
         'path' => :other_controller_method,
-        'args' => { as: 'move_to_better' }
+        'args' => { as: 'move' }
       } 
     }]
 
+Adminpanel is going to insert those routes into:
+    resources :model do
+      member do
+        put :some_controller_methods, { as: 'super_action', path: 'super-path' }
+        post :other_controller_method, { as: 'move' }
+      end
+    end
+
 # def self.collection_routes
+#### See member routes, and change for collection

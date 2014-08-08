@@ -1,4 +1,4 @@
-**Note** #### Every resource needs an instance method called `name` even it's only `def name return '' end`
+**Note** Every resource needs an instance method called `name` even it's only `def name return '' end`
 To create a resource just run the resource command, with 
 
 `rails g adminpanel:resource guitar description:wysiwyg price:float category:belongs_to release_date:datepicker`

@@ -1,3 +1,4 @@
+**Note** #### Every resource needs an instance method called `name` even it's only `def name return '' end`
 To create a resource just run the resource command, with 
 
 `rails g adminpanel:resource guitar description:wysiwyg price:float category:belongs_to release_date:datepicker`
@@ -11,12 +12,9 @@ of course, you can choose what parameters to send. The list of supported paramet
     field:string
     field:boolean
     field:datepicker
-    category:has_many # when the model has_many categories
+    category:has_many # when the resource you're creating has_many Adminpanel::Category
+    category:belongs_to # when the resource you're creating belongs_to Adminpanel::Category
 ```
-Also supports `belongs_to` asocciation as a value and `has_many`, they will generate the association needed in your model.
+support has_many through is a little hidden, the model and the model to go through are spearated with a comma, if no second parameter is passed, it'll guess a model to go through.
 
-The model and the model through are spearated with a comma, if no second parameter is passed, it'll guess a model to go through.
-
-**Note** that the belongs_to also needs that the model that belongs to (in this case category) **have the field "name" in the database.**
-
-`field` is the name of the field that you want in the database. This will make the migration, create the necessary files with the necessary information, after this you should migrate the database, and then you'd be able to acces "/adminpanel/yourmodel" and start creating objects
+`field` is the name of the field that you want in the database. This will make the migration, create the necessary files with the necessary information, after this you should migrate the database, and restart your server and be able to acces "/adminpanel/yourmodel" to start creating objects

@@ -11,6 +11,7 @@ The type in the values is the input that it's going to be generated.
 * `"type" => "text_area"`
 * `"type" => "date_picker"`
 * `'type' => 'enum_field'`
+* `'type' => 'resource_select'` # shows all your resources of the setup and lets you choose one
 * `"type" => "belongs_to", "model" => "Adminpanel::Category" #model is also required for type belongs_to`
 * `"type" => "has_many", "model" => "Adminpanel::Category" #model is also required in has many`
 

@@ -12,7 +12,6 @@ of course, you can choose what parameters to send. The list of supported paramet
     field:boolean
     field:datepicker
     category:has_many # when the model has_many categories
-    category,categorizations:has_many # when the model has_many categories through categorizations
 ```
 Also supports `belongs_to` asocciation as a value and `has_many`, they will generate the association needed in your model.
 

@@ -1,4 +1,6 @@
-**Note** Every resource needs an instance method called `name` even it's only `def name return '' end`
+**Note** Every resource needs an instance method called `name` even it's only 
+    
+    def name return '' end
 
 To create a resource just run the resource command, with 
 

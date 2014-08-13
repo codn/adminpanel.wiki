@@ -1,6 +1,8 @@
 **Note** Every resource needs an instance method called `name` even it's only 
     
-    def name return '' end
+    def name 
+      return '' # you can generate the name from other attributes too.
+    end
 
 To create a resource just run the resource command, with 
 

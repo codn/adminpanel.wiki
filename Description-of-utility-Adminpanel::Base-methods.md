@@ -1,3 +1,6 @@
+# Migration Generator
+There's a [migration generator](https://github.com/joseramonc/adminpanel/wiki/migration-generator) for adding new things to adminpanel resources. For deep customization keep reading.
+
 # def self.form_attributes
 The type in the values is the input that it's going to be generated.
 

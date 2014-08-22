@@ -1,8 +1,8 @@
-You can use `bundle exec rake adminpanel:populate[x, model, field:type field2:type2...]` to generate x records (x is an integer) of Adminpanel::Model whose attributes are of the type field:type...
+You can use `bundle exec rake adminpanel:populate[n, model, field:type field2:type2...]` to generate x records (n is an integer), model is Adminpanel::Model whose attributes are of the type field:type...
 
 supportes parameters for `type` are
 
-* `nothing` or any of valid option. Ramdom lorem 1..6 words
+* `nothing` or any of invalid option. Ramdom lorem 1..6 words
 * `name` Random name
 * `category` Faker::Commerce.product_name
 * `description` or `lorem` value will be a lorem ipsum between 60 and 80 words

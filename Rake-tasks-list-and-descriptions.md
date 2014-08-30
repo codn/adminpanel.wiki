@@ -8,7 +8,7 @@ The available rake tasks are
 
 * `adminpanel:user` creates and displays password for admin@codn.com user to log in.
 
-* `adminpanel:dump` **This is the recommended behavior when dumping**, Creates/overwrite `db/seeds.rb` with your sections and categories.
+* `adminpanel:dump"[category]"` this will creates a `categories.yml` file, and it's going to output the command that would be needed to load it
 
 * `adminpnael:dump_sections` Creates/overwrite `db/seeds.rb` with your sections
 

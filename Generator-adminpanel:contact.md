@@ -1,0 +1,5 @@
+You can create the basic contact template with:
+
+`rails g adminpanel:contact`
+
+This copies the contact template into your models folder for easier customization.

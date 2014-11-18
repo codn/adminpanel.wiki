@@ -12,6 +12,8 @@ The core parts of this documentation are:
 
 * [For customizing your resources](https://github.com/joseramonc/adminpanel/wiki/Description-of-utility-Adminpanel::Base-methods)
 
+* [For preparing your application for production](https://github.com/joseramonc/adminpanel/wiki/Generator-adminpanel:dump)
+
 * [Rake tasks](https://github.com/joseramonc/adminpanel/wiki/Rake-tasks-list-and-descriptions), useful actions.
 
 Also the include:: Facebook, Twitter, Instagram and Analytics are very nice to add. 

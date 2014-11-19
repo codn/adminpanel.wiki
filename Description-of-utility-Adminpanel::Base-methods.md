@@ -50,5 +50,9 @@ Adminpanel is going to insert those routes into:
       end
     end
 
+After this, you'll only need to: 
+* Implement the method into the corresponding controller 
+* Add your custom button button to your view.
+
 # def self.collection_routes
 #### See member routes, and change for collection

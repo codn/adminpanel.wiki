@@ -4,4 +4,4 @@ The command `rails generate adminpanel:gallery product` is going to create the f
 
 *  Add the relationship.
 
-*  Add `:photofiles_attributes` to attr_accessible
+*  Add `:photofiles_attributes` to the whitelisted attributes

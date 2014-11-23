@@ -8,6 +8,6 @@ The available rake tasks are
 
 * `adminpanel:user` creates and displays password for admin@codn.com user to log in.
 
-* `adminpnael:dump_sections` Creates/overwrite `db/seeds.rb` with your sections
+* `adminpanel:dump_sections` Creates/overwrite `db/seeds.rb` with your sections
 
 * `adminpanel:dump_categories` Creates/overwrite `db/seeds.rb` with your categories

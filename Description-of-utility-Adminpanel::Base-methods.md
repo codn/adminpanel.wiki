@@ -2,7 +2,7 @@
 The type in the values is the input that it's going to be generated.
 
 * `"type" => "text_field"`
-* `"type" => "adminpanel_file_field" #this works with a `[gallery](https://github.com/joseramonc/adminpanel/wiki/Uploaders-for-every-model)
+* `"type" => "adminpanel_file_field"` works for [adminpanel galleries](https://github.com/joseramonc/adminpanel/wiki/Generator-adminpanel:gallery)
 * `"type" => "file_field"` Used for single image input
 * `"type" => "non_image_file_field"` Used for single file inputs like pdfs or documents.
 * `"type" => "wysiwyg_field"`

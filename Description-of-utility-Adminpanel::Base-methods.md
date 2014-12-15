@@ -1,27 +1,41 @@
 # def self.form_attributes
-The type in the values is the input that it's going to be generated.
+This method is going to be used to generate the form and display the fields in the panel, it must return an array of hashes:
 
-* `"type" => "text_field"`
-* `"type" => "adminpanel_file_field"` works for [adminpanel galleries](https://github.com/joseramonc/adminpanel/wiki/Generator-adminpanel:gallery)
-* `"type" => "file_field"` Used for single image input
-* `"type" => "non_image_file_field"` Used for single file inputs like pdfs or documents.
-* `"type" => "wysiwyg_field"`
-* `"type" => "boolean"`
-* `"type" => "number_field"`
-* `"type" => "password_field"`
-* `"type" => "text_area"`
-* `"type" => "date_picker"`
+    def self.form_fields
+      [{
+        'name' => {
+          'type' => 'text_field',
+          'label' => 'Nickname',
+          'placeholder' => 'John Doe',
+          'show' => 'index'
+        }
+      }]
+    end
+
+in the example above, `'name'` is the database field, `'type'` is the form type, `'show'` is an extra attribute described below and label and placeholder are that.
+
+### types supported
+* `'type' => 'text_field'`
+* `'type' => 'adminpanel_file_field'` works for [adminpanel galleries](https://github.com/joseramonc/adminpanel/wiki/Generator-adminpanel:gallery)
+* `'type' => 'file_field'` Used for single image input
+* `'type' => 'non_image_file_field'` Used for single file inputs like pdfs or documents.
+* `'type' => 'wysiwyg_field'`
+* `'type' => 'boolean'`
+* `'type' => 'number_field'`
+* `'type' => 'password_field'`
+* `'type' => 'text_area'`
+* `'type' => 'date_picker'`
 * `'type' => 'enum_field'`
 * `'type' => 'resource_select'` Shows all your resources of the setup and lets you choose one
-* `"type" => "belongs_to", "model" => "Adminpanel::Category" #model is also required for type belongs_to`
-* `"type" => "has_many", "model" => "Adminpanel::Category" #model is also required in has many`
+* `"type" => "belongs_to", "model" => "Adminpanel::Category"` model is also required for type belongs_to
+* `"type" => "has_many", "model" => "Adminpanel::Category"` model is also required in has many
 
-Some special attributes can be passed in the properties
+### additional keys and values supported
 *  `'show' => 'false'` If you want an attribute that isn't going to be displayed in index and show.
 *  `'show' => 'index'` If you want an attribute to be displayed in index only.
 *  `'show' => 'show'` If you want an attribute to be displayed in show only.
-*  `'remote_resource' => false` This resource isn't going to be created in relations forms, valid when type is `has_many` and `belongs_to`
-* `'max-files' => 15` This is the maximum number of attachments that each model is going to have.
+*  `'remote_resource' => false` This resource isn't going to be created in relations forms, valid when `'type'` is `has_many` and `belongs_to`
+*  `'max-files' => 15` This is the maximum number of attachments that `adminpanel/thismodelfile.rb` is going to create.
 
 # def self.routes_options
 This method should return a hash with params for the `resources` method in the `routes`, for example

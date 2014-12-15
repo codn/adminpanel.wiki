@@ -5,7 +5,7 @@ The command `rails generate adminpanel:gallery product` is going to create the f
     ```
     {
       'productfiles' => {
-        'type': 'adminpanel_file_field',
+        'type' => 'adminpanel_file_field',
         'label' => 'productfiles'
       }
     }

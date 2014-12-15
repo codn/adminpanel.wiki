@@ -16,4 +16,5 @@ In `adminpanel/postfile.rb` define:
 
 After that, you'll have to: 
 * Add `include Adminpanel::Galleryzation` in `postfile.rb`
+* Create `adminpanel/postfiles_controller.rb`
 * Add a `position`(integer) database field. And you are ready to go!

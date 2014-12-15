@@ -2,12 +2,14 @@ The command `rails generate adminpanel:gallery product` is going to create the f
 
 *  Add the productfile to the form_field hash:
     
+    ```
     {
       'productfiles' => {
         'type': 'adminpanel_file_field',
         'label' => 'productfiles'
       }
     }
+    ```
 
 *  Add `mount_images :productfiles` to `adminpaenl/product.rb`
 

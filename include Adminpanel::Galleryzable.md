@@ -9,12 +9,19 @@ Given that your `Adminpanel::Post` alredy have `mount_images :postfiles` and you
     end
 
 In `adminpanel/postfile.rb` define:
+    
+    belongs_to :post
 
     def self.relation_field
       'post_id' #this is the parent model reference
     end
 
+    def self.display_name
+      'postfiles'
+    end
+
 After that, you'll have to: 
 * Add `include Adminpanel::Galleryzation` in `postfile.rb`
+* Include Adminpanel::Base
 * Create `adminpanel/postfiles_controller.rb`
 * Add a `position`(integer) database field. And you are ready to go!

@@ -1,7 +1,13 @@
 The command `rails generate adminpanel:gallery product` is going to create the files/migrations necessary for the gallery for `Adminpanel::Product`. After the command is run you'll have to:
 
-*  Add the productfile to the form_field hash.
+*  Add the productfile to the form_field hash:
+    {
+      'productfiles' => {
+        'type': 'adminpanel_file_field',
+        'label' => 'productfiles'
+      }
+    }
 
-*  Add the relationship.
+*  Add `mount_images :productfiles` to `adminpaenl/product.rb`
 
-*  Add `:photofiles_attributes` to the whitelisted attributes
+*  Add `productfiles_attributes: [:id, :file, :_destroy]` to the whitelisted attributes

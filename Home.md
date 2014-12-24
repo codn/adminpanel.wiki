@@ -4,15 +4,15 @@ Welcome to the adminpanel wiki!
 
 The core parts of this documentation are:
 
-* [For new app](https://github.com/joseramonc/adminpanel/wiki/Generator-adminpanel:initialize)
+* [Creating a New app](https://github.com/joseramonc/adminpanel/wiki/Generator-adminpanel:initialize)
 
-* [For creating new resources](https://github.com/joseramonc/adminpanel/wiki/Generator-adminpanel:resource)
+* [Creating new resources](https://github.com/joseramonc/adminpanel/wiki/Generator-adminpanel:resource)
 
-* [For adding fields to a resource](https://github.com/joseramonc/adminpanel/wiki/Generator-adminpanel:migration)
+* [Adding fields to a resource](https://github.com/joseramonc/adminpanel/wiki/Generator-adminpanel:migration)
 
-* [For customizing your resources](https://github.com/joseramonc/adminpanel/wiki/Description-of-utility-Adminpanel::Base-methods)
+* [Customizing your resources](https://github.com/joseramonc/adminpanel/wiki/Description-of-utility-Adminpanel::Base-methods)
 
-* [For preparing your application for production](https://github.com/joseramonc/adminpanel/wiki/Generator-adminpanel:dump)
+* [Preparing your application for production](https://github.com/joseramonc/adminpanel/wiki/Generator-adminpanel:dump)
 
 * [Rake tasks](https://github.com/joseramonc/adminpanel/wiki/Rake-tasks-list-and-descriptions), useful actions.
 

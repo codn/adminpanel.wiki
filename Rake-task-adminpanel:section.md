@@ -1,4 +1,4 @@
-To create a task you can use theh rake task to generate a section. The the first parameter is the name of the section, the second parameter is the name of the page and the third are the types of the section.
+To create a task you can use theh rake task to generate a section. The first parameter is the name of the section, the second parameter is the name of the page and the third are the types of the section.
 
 `bundle exec rake adminpanel:section[Mission, About Us, wysiwyg images]`
 

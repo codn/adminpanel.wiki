@@ -8,7 +8,7 @@ The core parts of this documentation are:
 
 * [For creating new resources](https://github.com/joseramonc/adminpanel/wiki/Generator-adminpanel:resource)
 
-* [For adding fieilds to a resource](https://github.com/joseramonc/adminpanel/wiki/Generator-adminpanel:migration)
+* [For adding fields to a resource](https://github.com/joseramonc/adminpanel/wiki/Generator-adminpanel:migration)
 
 * [For customizing your resources](https://github.com/joseramonc/adminpanel/wiki/Description-of-utility-Adminpanel::Base-methods)
 

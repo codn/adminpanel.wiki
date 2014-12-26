@@ -71,3 +71,6 @@ After this, you'll only need to:
 
 # def self.collection_routes
 #### See member routes, and change for collection
+
+# def self.collection_name
+This method returns the string that is going to be shown in the side menu, routes and breadcrumb, by default use the pluraliztion of `self.display_name`

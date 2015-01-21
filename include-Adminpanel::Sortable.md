@@ -1,4 +1,4 @@
-To add sortable option to a model itself in the index of that model (to add sort option to the model files see [galleryzation concern](https://github.com/joseramonc/adminpanel/wiki/include-Adminpanel::Galleryzable)).
+To add sortable option to a model itself in the index of that model (to add sort option to modelfiles see [galleryzation concern](https://github.com/joseramonc/adminpanel/wiki/include-Adminpanel::Galleryzable)).
 
 You need to:
 

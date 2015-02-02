@@ -11,15 +11,16 @@ To create a resource just run the resource command, with
 of course, you can choose what parameters to send. The list of supported parameters is:
 
 ```
+    field # no value given defaults to string
+    field:string
     field:wysiwyg
     field:float
     field:integer
-    field:string
     field:boolean
     field:datepicker
+    field:file # when a resource have a single attachment.
     category:has_many # when the resource you're creating has_many Adminpanel::Category
     category:belongs_to # when the resource you're creating belongs_to Adminpanel::Category
 ```
-support has_many through is a little hidden, the model and the model to go through are spearated with a comma, if no second parameter is passed, it'll guess a model to go through.
 
-`field` is the name of the field that you want in the database. This will make the migration, create the necessary files with the necessary information, after this you should migrate the database, and restart your server and be able to acces "/adminpanel/yourmodel" to start creating objects
+`field` is the name of the field that you want in the database. This will make the migration, create the necessary files with the necessary information, after this you should migrate the database, and restart your server and be able to enter "/adminpanel/yourmodel" to start creating records.

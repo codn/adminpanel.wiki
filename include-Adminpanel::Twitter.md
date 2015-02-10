@@ -7,3 +7,9 @@ And overwrite instance-method: `share_link` if isn't alredy
     end
 
 Then, you're ready to go!
+
+Make sure the application you're adding have: 
+* A website
+* A callback url 
+* Allows to login in the application.
+

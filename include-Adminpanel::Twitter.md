@@ -11,5 +11,5 @@ Then, you're ready to go!
 Make sure the application you're adding have: 
 * A website
 * A callback url (although it's going to be ignored)
-* Allows to login in the application (very important else a 401 unauthorized error will be risen)
+* Allows to login in the application (very important else a 401 unauthorized error will be raised)
 

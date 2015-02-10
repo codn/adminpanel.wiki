@@ -10,6 +10,6 @@ Then, you're ready to go!
 
 Make sure the application you're adding have: 
 * A website
-* A callback url 
+* A callback url (though it's going to be ignored)
 * Allows to login in the application.
 

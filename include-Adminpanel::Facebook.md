@@ -8,4 +8,6 @@ And overwrite instance_method
       Rails.application.routes.url_helpers.nintendo_url(self, host: 'www.rentadoraisla.com')
     end
 
-That method should return the link that it's going to be shared
+That method should return the link that it's going to be shared.
+
+Make sure your facebook application includes your host (development and production) url in the "Valid OAuth redirect URIs". (for development `http://localhost:3000` etc...

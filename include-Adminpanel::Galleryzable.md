@@ -25,3 +25,5 @@ After that, you'll have to:
 * Add a `position`(integer) database field to `postfile.rb`.
 * Add `include Adminpanel::Galleryzation` in `postfile.rb`
 * Include Adminpanel::Base in `postifle.rb`
+
+With this, you are free to call `@post.postfiles.ordered` and are going to be scoped by position

@@ -13,4 +13,4 @@ The command `rails generate adminpanel:gallery product` is going to create the f
 
 *  Add `mount_images :productfiles` to `adminpanel/product.rb`
 
-*  Add `productfiles_attributes: [:id, :file, :_destroy]` to the whitelisted attributes
+*  Add `{ productfiles_attributes: [:id, :file, :_destroy] }` to the whitelisted attributes

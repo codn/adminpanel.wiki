@@ -2,11 +2,7 @@ This concern is used to make the 'gallery' (or files) of an instantce orderable 
 
 We'll take `Adminpanel::Post` as an example implementation.
 
-Given that your `Adminpanel::Post` alredy have `mount_images :postfiles` and you want your postfiles to be ordered you need to define this method in `adminpanel/post.rb`:
-
-    def self.gallery_children
-      'postfiles' #this is your 'mount_images :postfiles' model
-    end
+Given that your `Adminpanel::Post` alredy have mounted gallery (with `mount_images :postfiles`)
 
 In `adminpanel/postfile.rb` define:
     

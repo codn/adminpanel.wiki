@@ -1,4 +1,4 @@
-This concern is used to make the 'gallery' (or files) of a model orderable (you'll be able to order them when viewing a member [show action]).
+This concern is used to make the 'gallery' (or files) of an instantce orderable (you'll be able to order them when viewing a member [show action]).
 
 We'll take `Adminpanel::Post` as an example implementation.
 
@@ -23,7 +23,7 @@ In `adminpanel/postfile.rb` define:
 After that, you'll have to: 
 * Create `adminpanel/postfiles_controller.rb`
 * Add a `position`(integer) database field to `postfile.rb`.
-* Add `include Adminpanel::Galleryzation` in `postfile.rb`
+* Add `include Adminpanel::SortableGallery` in `postfile.rb`
 * Include Adminpanel::Base in `postifle.rb`
 
 With this, you are free to call `@post.postfiles.ordered` and are going to be scoped by position

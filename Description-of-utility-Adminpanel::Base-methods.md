@@ -16,7 +16,7 @@ in the example above, `'name'` is the database field, `'type'` is the form type,
 
 ### types supported
 * `'type' => 'text_field'`
-* `'type' => 'adminpanel_file_field'` works for [adminpanel galleries](https://github.com/joseramonc/adminpanel/wiki/Generator-adminpanel:gallery)
+* `'type' => 'adminpanel_file_field'` works for [adminpanel galleries](https://github.com/codn/adminpanel/wiki/Generator-adminpanel:gallery)
 * `'type' => 'file_field'` Used for single image input
 * `'type' => 'non_image_file_field'` Used for single file inputs like pdfs or documents.
 * `'type' => 'wysiwyg_field'`

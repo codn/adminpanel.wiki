@@ -1,9 +1,3 @@
-**Note** Every resource needs an instance method called `name` even it's only 
-    
-    def name 
-      return '' # you can generate the name from other attributes too.
-    end
-
 To create a resource just run the resource command, with 
 
 `rails g adminpanel:resource guitar description:wysiwyg price:float category:belongs_to release_date:datepicker`
@@ -24,3 +18,9 @@ of course, you can choose what parameters to send. The list of supported paramet
 ```
 
 `field` is the name of the field that you want in the database. This will make the migration, create the necessary files with the necessary information, after this you should migrate the database, and restart your server and be able to enter "/adminpanel/yourmodel" to start creating records.
+
+**Note**: Every resource needs an instance method called `name` even it's only 
+    
+    def name 
+      return '' # you can generate the name from other attributes too.
+    end

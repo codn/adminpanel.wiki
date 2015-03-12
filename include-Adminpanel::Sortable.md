@@ -1,4 +1,4 @@
-To add sortable option to a model itself in the index of that model (to add sort option to modelfiles see [galleryzation concern](https://github.com/joseramonc/adminpanel/wiki/include-Adminpanel::Galleryzable)).
+To let drag and drop to records of a model, on that model's index page (to add sort option to the model gallery see [SortableGallery](https://github.com/codn/adminpanel/wiki/include-Adminpanel::SortableGallery)).
 
 You need to:
 

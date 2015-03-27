@@ -10,7 +10,7 @@ The core parts of this documentation are:
 
 * [Adding fields to a resource](https://github.com/codn/adminpanel/wiki/Generator-adminpanel:migration)
 
-* [Customizing your resources](https://github.com/codn/adminpanel/wiki/Description-of-utility-Adminpanel::Base-methods)
+* [Customizing your resources](https://github.com/codn/adminpanel/wiki/Adminpanel::Base-methods)
 
 * [Preparing your application for production](https://github.com/codn/adminpanel/wiki/Generator-adminpanel:dump)
 

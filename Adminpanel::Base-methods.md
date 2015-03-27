@@ -29,7 +29,7 @@ in the example above, `'name'` is the database field, `'type'` is the form type,
 * `'type' => 'resource_select'` Shows all your resources of the setup and lets you choose one
 * `"type" => "belongs_to", "model" => "Adminpanel::Category"` model is also required for type belongs_to
 * `"type" => "has_many", "model" => "Adminpanel::Category"` model is also required in has many
-* `"type" => "select", "options" => Proc.new { |object| object.custom_scope } # proc needs to return an array to send to `f.select`
+* `"type" => "select", "options" => Proc.new { |object| object.custom_scope }` # proc needs to return an array to send to `f.select
 
 ### additional keys and values supported
 *  `'show' => 'false'` If you want an attribute that isn't going to be displayed in index and show.

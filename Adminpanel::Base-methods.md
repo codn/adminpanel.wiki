@@ -27,15 +27,14 @@ in the example above, `'name'` is the database field, `'type'` is the form type,
 * `'type' => 'date_picker'`
 * `'type' => 'enum_field'`
 * `'type' => 'resource_select'` Shows all your resources of the setup and lets you choose one
-* `"type" => "belongs_to", "model" => "Adminpanel::Category"` model is also required for type belongs_to
-* `"type" => "has_many", "model" => "Adminpanel::Category"` model is also required in has many
-* `"type" => "select", "options" => Proc.new { |object| object.custom_scope }` # proc needs to return an array to send to `f.select
+* `'type" => 'select', "options" => Proc.new { |object| Adminpanel::Model.scope }`
+* `'type' => 'checkbox', "options" => Proc.new { |object| object.custom_scope } # you may use the object available to create the scope.
 
 ### additional keys and values supported
 *  `'show' => 'false'` If you want an attribute that isn't going to be displayed in index and show.
 *  `'show' => 'index'` If you want an attribute to be displayed in index only.
 *  `'show' => 'show'` If you want an attribute to be displayed in show only.
-*  `'remote_resource' => false` This resource isn't going to be created in relations forms, valid when `'type'` is `has_many` and `belongs_to`
+*  `'remote_resource' => false` This resource isn't going to be created in relations forms, valid when `'type'` is `select` or `checkbox`
 *  `'max-files' => 15` This is the maximum number of attachments that `adminpanel/thismodelfile.rb` is going to create.
 
 # def self.routes_options

@@ -28,7 +28,7 @@ in the example above, `'name'` is the database field, `'type'` is the form type,
 * `'type' => 'enum_field'`
 * `'type' => 'resource_select'` Shows all your resources of the setup and lets you choose one
 * `'type" => 'select', "options" => Proc.new { |object| Adminpanel::Model.scope }`
-* `'type' => 'checkbox', "options" => Proc.new { |object| object.custom_scope } # you may use the object available to create the scope.
+* `'type' => 'checkbox', "options" => Proc.new { |object| object.custom_scope }` # you may use the object available to create the scope.
 
 ### additional keys and values supported
 *  `'show' => 'false'` If you want an attribute that isn't going to be displayed in index and show.

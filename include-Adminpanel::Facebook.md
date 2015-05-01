@@ -9,7 +9,9 @@ And overwrite instance_method
     end
 
     # optional.
-    # if this method return something different than nil, it'll send it as the thumbnail of the facebook post by default it return nil.
+    # if this method return something different than nil, 
+    # it's going to be send as the thumbnail of the facebook post, 
+    # by default it returns nil and the image is choosen *randomly* by fb.
     def share_picture
       'http://example.com/image.png'
     end

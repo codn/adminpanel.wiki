@@ -5,7 +5,13 @@ You have to whitelist the params `fb_message`, and `fb_page_access_key` in your 
 And overwrite instance_method 
 
     def share_link
-      Rails.application.routes.url_helpers.nintendo_url(self, host: 'www.rentadoraisla.com')
+      Rails.application.routes.url_helpers.posts_url(self, host: 'www.example.com')
+    end
+
+    # optional.
+    # if this method return something different than nil, it'll send it as the thumbnail of the facebook post by default it return nil.
+    def share_picture
+      'http://example.com/image.png'
     end
 
 That method should return the link that it's going to be shared.

@@ -24,7 +24,7 @@ in the example above, `'name'` is the database field, `'type'` is the form type,
 * `'type' => 'number_field'`
 * `'type' => 'password_field'`
 * `'type' => 'text_area'`
-* `'type' => 'date_picker'`
+* `'type' => 'datepicker'`
 * `'type' => 'enum_field'`
 * `'type' => 'resource_select'` Shows all your resources of the setup and lets you choose one
 * `'type" => 'select', "options" => Proc.new { |object| Adminpanel::Model.scope }`
